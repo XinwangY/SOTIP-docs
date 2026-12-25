@@ -1,0 +1,10 @@
+.venv*/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+docs/_build/
+data/
+*.h5ad
+.DS_Store
