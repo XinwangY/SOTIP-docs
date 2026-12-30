@@ -6,6 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 project = "SOTIP"
 extensions = ["myst_nb"]
 html_theme = "sphinx_rtd_theme"
+html_theme_options = {"version_selector": False, "language_selector": False}
 html_show_copyright = False
 html_show_sourcelink = False
 nb_execution_mode = "off"
