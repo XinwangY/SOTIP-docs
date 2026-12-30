@@ -32,7 +32,7 @@ Select **SOTIP** and **Run → Run All Cells**.
 |---|---|---:|
 | [Mouse cortex](tutorials/02_osmfish.ipynb) | {download}`02_osmfish.ipynb <tutorials/02_osmfish.ipynb>` | 1 MB |
 | [Visium 151673](tutorials/03_visium.ipynb) | {download}`03_visium.ipynb <tutorials/03_visium.ipynb>` | 118 MB |
-| [SIMS liver](tutorials/04_liver.ipynb) | {download}`04_liver.ipynb <tutorials/04_liver.ipynb>` | Included |
+| [SIMS liver](tutorials/04_liver.ipynb) | {download}`04_liver.ipynb <tutorials/04_liver.ipynb>` | {download}`Cluster table <tutorials/inputs/liver_clusters.csv>` |
 
 Run notebooks in `docs/tutorials/`. Keep {download}`example_data.py <tutorials/example_data.py>` and the `inputs/` folder beside the notebooks. Data are cached in `data/`. ARI and correlations may vary across systems.
 

@@ -25,7 +25,8 @@ def build_download(app):
         "tutorials/04_liver.ipynb",
         "tutorials/inputs/liver_clusters.csv",
         "tutorials/figures/02_osmfish.png",
-        "tutorials/figures/visium_151673_k200_5c27136e.png",
+        "tutorials/figures/osmfish_maps.png",
+        "tutorials/figures/visium_151673_k200_seed4.png",
         "tutorials/figures/04_liver.png",
     ]
     with ZipFile(archive, "w", compression=ZIP_DEFLATED) as bundle:

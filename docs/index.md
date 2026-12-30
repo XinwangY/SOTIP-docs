@@ -10,9 +10,9 @@ Quantify spatial heterogeneity, identify tissue domains and compare microenviron
 |---|---|---|
 | [Spatial heterogeneity](tutorials/02_osmfish.ipynb) | osmFISH mouse cortex | SHN by cortical layer |
 | [Spatial domain identification](tutorials/03_visium.ipynb) | Visium 151673 | Seven domains and ARI |
-| [Differential microenvironment analysis](tutorials/04_liver.ipynb) | SIMS liver | Fibrosis-enriched clusters |
+| [Differential microenvironment analysis](tutorials/04_liver.ipynb) | SIMS liver cluster summary | Fibrosis enrichment |
 
-![Manual annotation and SOTIP domains with 200 EMD neighbors in Visium section 151673](tutorials/figures/visium_151673_k200_5c27136e.png)
+![Manual annotation and SOTIP domains with 10 spatial and 200 EMD neighbors in Visium section 151673](tutorials/figures/visium_151673_k200_seed4.png)
 
 ```{toctree}
 :hidden:

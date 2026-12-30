@@ -19,15 +19,15 @@ import sotip as st
 adata.X = adata.X.astype("float64")
 result = st.spatial_domain_mapping(
     adata, n_pcs=100, expression_neighbors=15,
-    expression_resolution=2, spatial_neighbors=13,
-    emd_neighbors=200, min_cls=7, resolution=0.6, pca_threads=1,
+    expression_resolution=2, spatial_neighbors=10,
+    emd_neighbors=200, min_cls=7, resolution=1.0, pca_threads=1,
 )
 labels = result.obs["leiden_EMD_merge"]
 ```
 
-Pass `adata.copy()` to preserve the expression graph.
+The wrapper uses the default seed. The [Visium tutorial](tutorials/03_visium.ipynb) sets the expression clustering seed in Scanpy.
 
-| [Visium](tutorials/03_visium.ipynb) step | Output |
+| Function | Output |
 |---|---|
 | `st.expression_graph` | PCA, UMAP, graph, `obs["leiden"]` |
 | `st.prepare_microenvironments` | Counts, distances, SHN |
